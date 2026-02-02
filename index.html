@@ -1,37 +1,250 @@
 <!DOCTYPE html>
-<html lang="om">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Calculator Pro</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chala Fashion</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <header>
+        <h1>Chala Fashion</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="order.html">Order</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
 
-    <div class="calculator">
-        <input type="text" id="display" disabled>
-        <div class="buttons">
-            <button class="clear" onclick="clearDisplay()">C</button>
-            <button class="op" onclick="appendToDisplay('/')">/</button>
-            <button class="op" onclick="appendToDisplay('*')">×</button>
-            <button class="op" onclick="appendToDisplay('-')">-</button>
-            
-            <button onclick="appendToDisplay('7')">7</button>
-            <button onclick="appendToDisplay('8')">8</button>
-            <button onclick="appendToDisplay('9')">9</button>
-            <button class="op" onclick="appendToDisplay('+')">+</button>
-            
-            <button onclick="appendToDisplay('4')">4</button>
-            <button onclick="appendToDisplay('5')">5</button>
-            <button onclick="appendToDisplay('6')">6</button>
-            <button class="equal" onclick="calculate()">=</button>
-            
-            <button onclick="appendToDisplay('1')">1</button>
-            <button onclick="appendToDisplay('2')">2</button>
-            <button onclick="appendToDisplay('3')">3</button>
-            <button onclick="appendToDisplay('0')">0</button>
-        </div>
-    </div>
+    <main>
+        <h2>Uffata keenya</h2>
+        <div id="product-list"></div>
+    </main>
 
-    <script src="script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Chala Fashion</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="order.html">Order</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2 id="product-name"></h2>
+        <p id="product-price"></p>
+
+        <form id="order-form">
+            <label for="size">Size:</label>
+            <select id="size" required>
+                <option value="">Select size</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+            </select>
+
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" min="1" value="1" required>
+
+            <button type="submit">Add to Order</button>
+        </form>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Now</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Chala Fashion</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="order.html">Order</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>1000649648518</h2>
+        <form id="booking-form">
+            <label for="name">chala worku:</label>
+            <input type="text" id="name" required>
+
+            <label for="phone">0927879896:</label>
+            <input type="text" id="0927879896" required>
+
+            <label for="address">meta wal-kite:</label>
+            <input type="text" id="meta wal-kite" required>
+
+            <label>Payment:</label>
+            <label><input type="radio" name="payment" value="Telebirr" required> Telebirr</label>
+            <label><input type="radio" name="payment" value="CBEBirr" required> CBE Birr</label>
+
+            <button type="submit">Submit Order</button>
+        </form>
+
+        <div id="order-success" style="display:none;">Order submitted successfully!</div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Chala Fashion</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="order.html">Order</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2 id="product-name"></h2>
+        <p id="product-price"></p>
+
+        <form id="order-form">
+            <label for="size">Size:</label>
+            <select id="size" required>
+                <option value="">Select size</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+            </select>
+
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" min="1" value="1" required>
+
+            <button type="submit">Add to Order</button>
+        </form>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Now</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Chala Fashion</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="order.html">Order</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Book Your Order</h2>
+        <form id="booking-form">
+            <label for="name">chala worku:</label>
+            <input type="text" id="name" required>
+
+            <label for="phone">Bilbila:</label>
+            <input type="text" id="phone" required>
+
+            <label for="address">Address:</label>
+            <input type="text" id="address" required>
+
+            <label>Payment:</label>
+            <label><input type="radio" name="payment" value="Telebirr" required> Telebirr</label>
+            <label><input type="radio" name="payment" value="CBEBirr" required> CBE Birr</label>
+
+            <button type="submit">Submit Order</button>
+        </form>
+
+        <div id="order-success" style="display:none;">Order submitted successfully!</div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Admin Dashboard</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="order.html">Order</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>All Orders</h2>
+        <table id="order-table">
+            <tr>
+                <th>burtukan worku</th>
+                <th>0967078382</th>
+                <th>meta wal-kite</th>
+                <th>100000</th>
+            </tr>
+        </table>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+const productList = document.getElementById("product-list");
+
+if (productList) {
+  products.forEach(p => {
+    const card = document.createElement("div");
+    card.className = "product-card";
+    card.innerHTML = `
+      <img src="${p.image}" alt="${p.name}">
+      <h3>${p.name}</h3>
+      <p>Gatii: ${p.price} ETB</p>
+      <a href="order.html?product=${p.id}" class="btn">Order Now</a>
+    `;
+    productList.appendChild(card);
+  });
+}
